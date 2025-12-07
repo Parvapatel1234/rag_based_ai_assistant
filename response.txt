@@ -1,0 +1,7 @@
+So, you're looking for information on when HTML is concluded in your Sigma web development course.
+
+From what I can see, HTML concludes around 2 minutes and 16 seconds into Video 13. You can find this info by checking Video 13 at timestamp 522.32 - 522.16.
+
+However, if you want a bit more context, the instructor actually mentions that they will finish teaching HTML in Video 13 but only briefly shows some examples of HTML code tags and entities before concluding it. 
+
+You can find the relevant video by watching Video 13 from the start.

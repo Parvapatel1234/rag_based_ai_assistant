@@ -1,0 +1,11 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"type": "Live Preview",
+			"workspacePath": "p:\\rag based ai assistant\\by me",
+			"problemMatcher": [],
+			"label": "Live Preview: Run Server"
+		}
+	]
+}
